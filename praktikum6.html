@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Praktikum JavaScript</title></head>
+<body>
+  <h2>Praktikum Basic JavaScript</h2>
+  <p>Lihat hasil melalui Console (F12).</p>
+  <script>
+
+    // data  mahasiswa
+    const nama = "Aprlyani A'zahra";
+    const tugas = 100;
+    const uts = 80;
+    const uas = 90;
+
+    // menghitung nilai akhir berdasarkan bobot tugas, UTS, dan UAS
+    const nilaiAkhir = (tugas * 30 + uts * 30 + uas * 40) / 100;
+
+    // percabangan penentu status kelulusan
+    let status;
+    if (nilaiAkhir >= 60) {
+      status = "LULUS";
+    } else {
+      status = "TIDAK LULUS";
+    }
+    
+    console.log("Nama mahasiswa:", nama);
+    console.log("Nilai akhir:", nilaiAkhir);
+    console.log("Status kelulusan:", status);
+  </script>
+</body>
+</html>
